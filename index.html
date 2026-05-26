@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClearWeb — Agence web à Vienne (Isère)</title>
+  <meta name="description" content="ClearWeb crée des sites web sur mesure pour les commerces, restaurants et entrepreneurs locaux de Vienne et ses alentours." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:ital,wght@0,400;0,500;0,600;1,400;1,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ============================================================
+     NAV
+     ============================================================ -->
+<header class="nav" role="banner">
+  <div class="container nav__inner">
+    <a href="#top" class="logo" aria-label="ClearWeb — accueil">
+      <span class="logo__mark" aria-hidden="true"></span>
+      ClearWeb
+    </a>
+
+    <nav class="nav__links" aria-label="Navigation principale">
+      <a href="#styles">Portfolio</a>
+      <a href="#services">Services</a>
+      <a href="#about">À propos</a>
+      <a href="#process">Processus</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav__cta">
+      <a href="#contact" class="btn btn--ghost btn--sm">Devis gratuit</a>
+      <a href="#contact" class="btn btn--primary btn--sm">
+        Démarrer un projet
+        <svg class="arrow" width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 7h8m-3-3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <button class="nav__burger" aria-label="Ouvrir le menu"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero__bg" aria-hidden="true">
+    <div class="hero__grid"></div>
+    <div class="hero__glow"></div>
+    <div class="hero__noise"></div>
+  </div>
+
+  <div class="container">
+    <div class="eyebrow hero__chip reveal">Agence web · Vienne, Isère</div>
+    <h1 id="hero-title" class="reveal" style="--reveal-delay: .08s">
+      Votre présence en ligne,<br />
+      <em>enfin à votre image.</em>
+    </h1>
+    <p class="hero__sub reveal" style="--reveal-delay: .16s">
+      ClearWeb crée des sites web sur mesure pour les commerces et entrepreneurs locaux
+      de Vienne et ses alentours. Pas de templates recyclés — juste du travail soigné,
+      par des humains que vous pouvez appeler.
+    </p>
+    <div class="hero__cta reveal" style="--reveal-delay: .24s">
+      <a href="#styles" class="btn btn--primary">
+        Voir nos créations
+        <svg class="arrow" width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 7h8m-3-3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a href="#contact" class="btn btn--ghost">Nous contacter</a>
+    </div>
+
+    <!-- Browser mockup -->
+    <div class="hero__device reveal" style="--reveal-delay: .35s">
+      <div class="browser">
+        <div class="browser__bar">
+          <div class="browser__dots"><i></i><i></i><i></i></div>
+          <div class="browser__url"><i></i>votre-restaurant.fr</div>
+        </div>
+        <div class="browser__body">
+          <div>
+            <div class="eyebrow" style="margin-bottom: 20px;">Aperçu live</div>
+            <h3>La maison Brunet, depuis 1987.</h3>
+            <p>Restaurant familial au cœur de Vienne. Réservez votre table en deux clics.</p>
+            <a href="#" class="mini-cta" onclick="event.preventDefault()">Réserver une table →</a>
+          </div>
+          <div class="browser__visual">PHOTO PRODUIT</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SERVICES
+     ============================================================ -->
+<section id="services" class="services" aria-labelledby="services-title">
+  <div class="container">
+    <div class="section__head reveal">
+      <div class="eyebrow">02 — Ce qu'on fait</div>
+      <h2 id="services-title">Trois façons de mettre votre activité en ligne.</h2>
+      <p>Selon votre besoin, on construit la bonne solution — sans surfacturer ce dont vous n'avez pas besoin.</p>
+    </div>
+
+    <div class="services__grid">
+      <!-- Service 1 -->
+      <article class="service reveal" style="--reveal-delay: .05s">
+        <div class="service__glow"></div>
+        <div class="service__icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M3 8h18" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M9 21h6M12 18v3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3>Sites vitrines</h3>
+        <p>Présentez votre activité, vos horaires, votre savoir-faire — avec un site qu'on remarque.</p>
+        <ul class="service__list">
+          <li>Design 100% sur mesure</li>
+          <li>Référencement local (Vienne, Lyon)</li>
+          <li>Formulaire de contact &amp; carte</li>
+          <li>Hébergement &amp; maintenance inclus</li>
+        </ul>
+        <div class="service__price">À partir de 1 290 € · 3 semaines</div>
+      </article>
+
+      <!-- Service 2 -->
+      <article class="service reveal" style="--reveal-delay: .15s">
+        <div class="service__glow"></div>
+        <div class="service__icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16l-1.5 10a2 2 0 0 1-2 1.7H7.5a2 2 0 0 1-2-1.7L4 7z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="M8 7V5a4 4 0 0 1 8 0v2" stroke="currentColor" stroke-width="1.6"/>
+          </svg>
+        </div>
+        <h3>E-commerce</h3>
+        <p>Vendez en ligne facilement. On gère le catalogue, les paiements, le stock — vous gérez le reste.</p>
+        <ul class="service__list">
+          <li>Boutique gérable depuis votre tél.</li>
+          <li>Paiement Stripe / PayPal sécurisé</li>
+          <li>Suivi commandes &amp; clients</li>
+          <li>Formation incluse, 2h en visio</li>
+        </ul>
+        <div class="service__price">À partir de 2 490 € · 5 semaines</div>
+      </article>
+
+      <!-- Service 3 -->
+      <article class="service reveal" style="--reveal-delay: .25s">
+        <div class="service__glow"></div>
+        <div class="service__icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="13" rx="2" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M7 10l-2 2 2 2M17 10l2 2-2 2M14 8l-3 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h3>Applications web</h3>
+        <p>Outils sur mesure, automatisations, portails clients : on transforme vos tableaux Excel en vrai logiciel.</p>
+        <ul class="service__list">
+          <li>Cahier des charges co-écrit</li>
+          <li>Interface adaptée à vos équipes</li>
+          <li>Connexions API (Stripe, Pappers…)</li>
+          <li>Évolutions sur abonnement</li>
+        </ul>
+        <div class="service__price">Sur devis · à partir de 4 900 €</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     STYLES VITRINE
+     ============================================================ -->
+<section id="styles" class="styles" aria-labelledby="styles-title">
+  <div class="container">
+    <div class="section__head center reveal">
+      <div class="eyebrow">03 — Notre vitrine</div>
+      <h2 id="styles-title">Quel design vous ressemble&nbsp;?</h2>
+      <p>Chaque client est unique. Voici 5 univers visuels différents — dites-nous lequel vous attire, on s'occupe du reste.</p>
+    </div>
+
+    <div class="styles__grid">
+
+      <!-- Style 1 — Élégant & Minimaliste -->
+      <article class="style-card reveal" style="--reveal-delay: .05s">
+        <div class="style-card__preview preview--elegant" aria-hidden="true">
+          <div class="pv-nav"><span>Maison Aubry</span><span>Carnet · Contact</span></div>
+          <div class="pv-title">L'art de la lenteur, en pleine ville.</div>
+          <div class="pv-foot">Coach &amp; consultante · depuis 2014</div>
+        </div>
+        <div class="style-card__body">
+          <div class="style-card__meta"><span></span>Style 01</div>
+          <h3>Élégant &amp; Minimaliste</h3>
+          <p>Beaucoup d'espace, peu de bruit. Une typographie serif raffinée, une palette ivoire et beige, des photos posées. Le luxe qui se chuchote.</p>
+          <div class="style-card__client">Pour : <b>coachs, consultants, prestataires haut de gamme</b></div>
+          <button class="style-card__cta" data-style-cta="Élégant & Minimaliste">
+            Ce style m'intéresse
+            <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 7h8m-3-3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </article>
+
+      <!-- Style 2 — Chaleureux & Gourmand -->
+      <article class="style-card reveal" style="--reveal-delay: .12s">
+        <div class="style-card__preview preview--warm" aria-hidden="true">
+          <div class="pv-title">Le four<br/>tourne depuis<br/>5h du matin.</div>
+          <div class="pv-tags"><span>Boulangerie</span><span>Sans gluten</span><span>Bio</span></div>
+        </div>
+        <div class="style-card__body">
+          <div class="style-card__meta"><span></span>Style 02</div>
+          <h3>Chaleureux &amp; Gourmand</h3>
+          <p>Des tons brûlés, des photos qui donnent faim, une mise en page généreuse. On sent l'odeur du pain à travers l'écran.</p>
+          <div class="style-card__client">Pour : <b>restaurants, traiteurs, boulangeries, cavistes</b></div>
+          <button class="style-card__cta" data-style-cta="Chaleureux & Gourmand">
+            Ce style m'intéresse
+            <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 7h8m-3-3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </article>
+
+      <!-- Style 3 — Dynamique & Sportif -->
+      <article class="style-card reveal" style="--reveal-delay: .05s">
+        <div class="style-card__preview preview--sport" aria-hidden="true">
+          <div class="pv-stat">+38%<small>de PR cette saison</small></div>
+          <div class="pv-bar"></div>
+        </div>
+        <div class="style-card__body">
+          <div class="style-card__meta"><span></span>Style 03</div>
+          <h3>Dynamique &amp; Sportif</h3>
+          <p>Couleurs vives, chiffres qui claquent, mouvement partout. Pour faire monter l'adrénaline dès l'ouverture du site.</p>
+          <div class="style-card__client">Pour : <b>salles de sport, clubs, coachs fitness, associations</b></div>
+          <button class="style-card__cta" data-style-cta="Dynamique & Sportif">
+            Ce style m'intéresse
+            <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 7h8m-3-3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </article>
+
+      <!-- Style 4 — Artisanal & Local -->
+      <article class="style-card reveal" style="--reveal-delay: .12s">
+        <div class="style-card__preview preview--craft" aria-hidden="true">
+          <div class="pv-stamp">— Établi 2003 · Vienne 38 —</div>
+          <div class="pv-title">Fait <em>main</em>,<br/>fait <em>juste</em>.</div>
+          <div class="pv-num">N° 014 / 200</div>
+        </div>
+        <div class="style-card__body">
+          <div class="style-card__meta"><span></span>Style 04</div>
+          <h3>Artisanal &amp; Local</h3>
+          <p>Textures papier, tons terre, détails tamponnés. Le site reflète la patience et la précision du travail manuel.</p>
+          <div class="style-card__client">Pour : <b>artisans, producteurs, commerces de proximité</b></div>
+          <button class="style-card__cta" data-style-cta="Artisanal & Local">
+            Ce style m'intéresse
+            <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 7h8m-3-3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </article>
+
+      <!-- Style 5 — Pro & Corporate -->
+      <article class="style-card reveal" style="--reveal-delay: .19s">
+        <div class="style-card__preview preview--corp" aria-hidden="true">
+          <div class="pv-nav">
+            <b>Vialex Conseil</b>
+            <span>Expertises · Équipe · Insights</span>
+          </div>
+          <div class="pv-block">
+            <h4>Le droit des affaires,<br/>sans le jargon.</h4>
+            <p>Cabinet d'avocats indépendant. PME, scale-ups, M&amp;A.</p>
+            <span class="pv-btn">Prendre RDV</span>
+          </div>
+          <div class="pv-foot"><span>Paris</span><span>Vienne</span><span>Lyon</span></div>
+        </div>
+        <div class="style-card__body">
+          <div class="style-card__meta"><span></span>Style 05</div>
+          <h3>Pro &amp; Corporate</h3>
+          <p>Structure claire, grille rigoureuse, palette sobre. Le sérieux qui rassure dès la première seconde.</p>
+          <div class="style-card__client">Pour : <b>PME, agences, professions libérales</b></div>
+          <button class="style-card__cta" data-style-cta="Pro & Corporate">
+            Ce style m'intéresse
+            <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 7h8m-3-3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     ABOUT
+     ============================================================ -->
+<section id="about" class="about" aria-labelledby="about-title">
+  <div class="container">
+    <div class="about__grid">
+      <div class="reveal">
+        <div class="eyebrow">04 — Qui on est</div>
+        <h2 id="about-title">Deux frères, une ville, une conviction.</h2>
+        <p>On est <strong>Jérémy et Léo</strong>, basés à Vienne depuis toujours. On a créé ClearWeb pour une raison simple&nbsp;: trop de bons commerces locaux n'ont pas de site à la hauteur de ce qu'ils valent. On change ça.</p>
+        <p>Pas d'agence faceless, pas de sous-traitance à l'étranger. Vous nous appelez, on répond. Vous nous croisez au marché, on se serre la main.</p>
+
+        <div class="about__signature">
+          <div>
+            <div class="about__signature__name">Jérémy &amp; Léo</div>
+            <div class="about__signature__role">Co-fondateurs · Développement &amp; Design</div>
+          </div>
+        </div>
+
+        <div class="about__stats">
+          <div class="about__stat">
+            <span class="num" data-count="47" data-suffix="+">0+</span>
+            <span class="lbl">Projets livrés</span>
+          </div>
+          <div class="about__stat">
+            <span class="num" data-count="100" data-suffix="%">0%</span>
+            <span class="lbl">Clients du coin</span>
+          </div>
+          <div class="about__stat">
+            <span class="num"><span>2</span>4h</span>
+            <span class="lbl">Délai de réponse</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about__portrait reveal" style="--reveal-delay: .15s" aria-label="Portrait des fondateurs (placeholder)">
+        <div class="about__silhouettes" aria-hidden="true">
+          <div class="silhouette"></div>
+          <div class="silhouette"></div>
+        </div>
+        <div class="about__portrait__label">[ photo des fondateurs ]</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     PROCESS
+     ============================================================ -->
+<section id="process" class="process" aria-labelledby="process-title">
+  <div class="container">
+    <div class="section__head center reveal">
+      <div class="eyebrow">05 — Comment ça marche</div>
+      <h2 id="process-title">Quatre étapes, zéro mystère.</h2>
+      <p>De la première discussion à la mise en ligne, on vous tient au courant à chaque étape. Pas de jargon, pas de surprise.</p>
+    </div>
+
+    <div class="process__grid">
+      <span class="process__line" aria-hidden="true"></span>
+
+      <div class="step reveal" style="--reveal-delay: .05s">
+        <div class="step__num">01</div>
+        <h3>Discussion</h3>
+        <p>On prend un café (ou un appel). Vous nous racontez votre activité, vos clients, ce qui vous tient à cœur.</p>
+        <span class="step__time">~ 45 min · gratuit</span>
+      </div>
+
+      <div class="step reveal" style="--reveal-delay: .12s">
+        <div class="step__num">02</div>
+        <h3>Proposition</h3>
+        <p>On vous envoie un devis clair, un planning précis et un premier aperçu visuel pour valider la direction.</p>
+        <span class="step__time">Sous 5 jours</span>
+      </div>
+
+      <div class="step reveal" style="--reveal-delay: .19s">
+        <div class="step__num">03</div>
+        <h3>Création</h3>
+        <p>On construit votre site. Vous avez accès à un lien privé pour suivre l'avancement et donner votre avis.</p>
+        <span class="step__time">3 à 6 semaines</span>
+      </div>
+
+      <div class="step reveal" style="--reveal-delay: .26s">
+        <div class="step__num">04</div>
+        <h3>Livraison</h3>
+        <p>Mise en ligne, formation, et accompagnement pendant 30 jours. Votre site est là, prêt à recevoir vos clients.</p>
+        <span class="step__time">+ support inclus</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CONTACT
+     ============================================================ -->
+<section id="contact" class="contact" aria-labelledby="contact-title">
+  <div class="container">
+    <div class="contact__grid">
+      <div class="contact__info reveal">
+        <div class="eyebrow">06 — Discutons</div>
+        <h2 id="contact-title">Un projet en tête&nbsp;? On vous répond sous 24h.</h2>
+        <p>Décrivez-nous votre activité et ce dont vous avez besoin. Pas besoin d'être technique — c'est notre job.</p>
+
+        <div class="contact__cards">
+          <div class="contact__card">
+            <div class="contact__card__icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M3 6.5l9 6 9-6M3 6.5v11A1.5 1.5 0 0 0 4.5 19h15a1.5 1.5 0 0 0 1.5-1.5v-11M3 6.5A1.5 1.5 0 0 1 4.5 5h15A1.5 1.5 0 0 1 21 6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div>
+              <b>hello@clearweb.fr</b>
+              <span>Réponse sous 24h ouvrées</span>
+            </div>
+          </div>
+          <div class="contact__card">
+            <div class="contact__card__icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div>
+              <b>04 74 00 00 00</b>
+              <span>Du lundi au vendredi, 9h–18h</span>
+            </div>
+          </div>
+          <div class="contact__card">
+            <div class="contact__card__icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 22s7-7.5 7-13a7 7 0 1 0-14 0c0 5.5 7 13 7 13z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                <circle cx="12" cy="9" r="2.5" stroke="currentColor" stroke-width="1.6"/>
+              </svg>
+            </div>
+            <div>
+              <b>Vienne, Isère</b>
+              <span>Et toute l'aire Lyon Sud</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <form id="contact-form" class="form reveal" style="--reveal-delay: .12s" novalidate>
+        <div id="form-success" class="form__success" role="status">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M8 12l3 3 5-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Message reçu&nbsp;! On vous répond sous 24h.
+        </div>
+
+        <div class="form__row">
+          <div class="field field--row">
+            <label for="name">Votre nom</label>
+            <input type="text" id="name" name="name" placeholder="Jean Dupont" autocomplete="name" />
+          </div>
+          <div class="field field--row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="jean@exemple.fr" autocomplete="email" />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="project">Type de projet</label>
+          <select id="project" name="project">
+            <option value="">Sélectionnez…</option>
+            <option value="vitrine">Site vitrine</option>
+            <option value="ecommerce">Site e-commerce</option>
+            <option value="webapp">Application web sur mesure</option>
+            <option value="refonte">Refonte d'un site existant</option>
+            <option value="autre">Autre / je ne sais pas encore</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="message">Votre projet en quelques mots</label>
+          <textarea id="message" name="message" placeholder="Parlez-nous de votre activité et de ce que vous aimeriez accomplir…"></textarea>
+        </div>
+
+        <div class="form__submit">
+          <button type="submit" class="btn btn--primary">
+            Envoyer le message
+            <svg class="arrow" width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 7h8m-3-3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <p class="form__legal">Vos données restent chez nous. Pas de revente, pas de spam, c'est promis.</p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a href="#top" class="logo">
+          <span class="logo__mark" aria-hidden="true"></span>
+          ClearWeb
+        </a>
+        <p>Agence web fondée par deux frères, à Vienne (38). Le digital local, fait avec soin.</p>
+      </div>
+      <div class="footer__col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Sites vitrines</a></li>
+          <li><a href="#services">E-commerce</a></li>
+          <li><a href="#services">Applications web</a></li>
+          <li><a href="#services">Maintenance</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Agence</h4>
+        <ul>
+          <li><a href="#about">À propos</a></li>
+          <li><a href="#styles">Portfolio</a></li>
+          <li><a href="#process">Processus</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Légal</h4>
+        <ul>
+          <li><a href="#">Mentions légales</a></li>
+          <li><a href="#">CGV</a></li>
+          <li><a href="#">Confidentialité</a></li>
+          <li><a href="#">Cookies</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>© 2026 ClearWeb — Tous droits réservés. Conçu à Vienne, avec soin.</p>
+      <div class="socials" aria-label="Réseaux sociaux">
+        <a href="#" aria-label="Instagram">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        </a>
+        <a href="#" aria-label="LinkedIn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor" stroke-width="1.6"/><path d="M8 10v7M8 7.5v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </a>
+        <a href="#" aria-label="GitHub">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.4c0-.9-.1-1.3-.5-1.8 2.6-.3 5.4-1.3 5.4-5.8 0-1.3-.4-2.4-1.2-3.2.1-.3.5-1.5-.1-3.1 0 0-1-.3-3.4 1.2a11 11 0 0 0-6.2 0C6.6 2.9 5.6 3.2 5.6 3.2c-.6 1.6-.2 2.8-.1 3.1A4.6 4.6 0 0 0 4.2 9.5c0 4.5 2.8 5.5 5.4 5.8-.3.3-.6.8-.7 1.5-.6.3-2.2.8-3.2-.9 0 0-.6-1-1.7-1.1 0 0-1.1 0-.1.7 0 0 .7.3 1.2 1.6 0 0 .6 2 3.7 1.3v2.1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
